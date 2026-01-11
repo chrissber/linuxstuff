@@ -1,0 +1,8 @@
+alias lsa='ls -ltra'
+alias md='mkdir -p'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias .e='exit'
+alias .h='cd ~'
+alias ff='find . -type f'
+alias cb='xclip -selection clipboard'
