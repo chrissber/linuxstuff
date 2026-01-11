@@ -6,3 +6,5 @@ alias .e='exit'
 alias .h='cd ~'
 alias ff='find . -type f'
 alias cb='xclip -selection clipboard'
+alias mytm='tmux -S mytm'
+
